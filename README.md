@@ -16,7 +16,7 @@ This is an unofficial add-on for Windows. It isn't affiliated with Handy.
 
 ## Install
 
-1. Download the zip file from this repository's release and extract it. You get two files: `transcription` and `rules.txt`.
+1. Download the zip file from this repository's [release](https://github.com/thepowerprocess/handy-text-rules/releases) and extract it. You get two files: `transcription` and `rules.txt`.
 2. Quit Handy, including its icon in the system tray.
 3. Navigate to this folder `%APPDATA%\com.pais.handy`
 4. Create a `hooks` folder if one isn't there.
