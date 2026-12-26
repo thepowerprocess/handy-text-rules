@@ -7,7 +7,7 @@ You say:  hello comma how are you question mark
 You get:  Hello, how are you?
 ```
 
-This is an unofficial add-on for Windows. It isn't affiliated with Handy.
+This is an unofficial add-on for Windows. It isn't affiliated with Handy. It takes advantage of the [transcription hook](https://github.com/cjpais/Handy/pull/930) feature which is simpler than using post processing via a local or cloud LLM to execute simple rules.
 
 ## Requirements
 
