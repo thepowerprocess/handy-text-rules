@@ -1,0 +1,57 @@
+# Text rules: word swaps, spacing, punctuation and regular expressions.
+# Keep this file in the same folder as "transcription".
+# Save your changes and they apply to your next dictation. No rebuild or restart needed.
+# Without this file, nothing is changed.
+#
+# EVERY LINE RUNS IN ORDER, FROM TOP TO BOTTOM. Each one sees the result of the lines above it.
+# Comma-separated phrases on ONE line are matched together in a single pass (longer ones win),
+# so their order doesn't matter. Between lines it does:
+# put longer phrases above shorter ones they contain ("backward slash" above "slash").
+# A section name sets what the lines below it do. Use any section as many times as you like.
+#
+# Format:   spoken words, other spoken words = result
+# In a result, \n is a new line, \t is a tab, \s is a space and \\ is a backslash.
+# Lines starting with # are ignored, and so are lines that don't fit the format.
+#
+#   [replace]  swaps words, keeping the spacing and punctuation around them
+#   [attach]   sticks to the word before; the next word is capitalized after . ? !
+#   [open]     sticks to the word after
+#   [close]    sticks to the word before, keeping any . ? ! already there
+#   [join]     sticks to both words
+#   [break]    starts a new line and capitalizes the next word
+#   [regex]    pattern => result  (leave the result empty to remove the match)
+#
+# Under all but [replace] and [regex], "literal comma" gives the word itself, and words
+# right after "a", "an" or "the" are left alone.
+
+[replace]
+#gelato = frozen yogurt
+
+# Removes everything you say between "start aside" and "end aside". Remove the # to turn it on.
+[regex]
+#[ \t]*\bstart aside\b.*?\bend aside\b[.,]? =>
+
+[attach]
+period, full stop = .
+comma = ,
+semicolon, semi colon = ;
+colon = :
+question mark = ?
+exclamation mark, exclamation point = !
+
+[open]
+open paren, open parenthesis, open parentheses = (
+open quote, open quotes = "
+
+[close]
+close paren, close parenthesis, close parentheses = )
+close quote, close quotes, end quote, unquote = "
+
+[join]
+backward slash, back slash, backslash = \\
+slash, forward slash = /
+hyphen = -
+
+[break]
+new line, newline = \n
+new paragraph = \n\n
