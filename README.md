@@ -14,29 +14,15 @@ This is an unofficial add-on for Windows. It isn't affiliated with Handy.
 - Windows 10 or 11
 - Handy (tested with version 0.10.3)
 
-## Before you install
-
-The `transcription` file is a small program that **isn't code-signed**:
-
-- **Smart App Control** (Windows 11) will probably block it. There's no way to allow a single app, so using this may mean turning Smart App Control off. That lowers protection for your whole PC, so decide whether it's worth it.
-- **Antivirus software** may flag it. If you trust the download, add an exception for that one file, not for a whole folder.
-
 ## Install
 
 1. Download the zip file from this repository and extract it. You get two files: `transcription` and `rules.txt`.
 2. Quit Handy, including its icon in the system tray.
-3. Press `Win + R`, paste this and press Enter:
-
-   ```text
-   %APPDATA%\com.pais.handy
-   ```
-
-4. Open the `hooks` folder, or create it if it isn't there.
-5. Copy both files into `hooks`. If you already have a `transcription` file there, back it up first.
+3. Navigate to this folder `%APPDATA%\com.pais.handy`
+4. Create a `hooks` folder if one isn't there.
+5. Copy both files into `hooks`.
 6. Start Handy.
-
-Keep the name exactly `transcription`, with no `.exe` or other extension. Make sure there's no `transcription.exe` in the same folder, or it may run instead.
-
+   
 If you use the portable version of Handy, put the `hooks` folder in its data folder instead.
 
 **Test it:** open Notepad and dictate "hello comma world period". You should get `Hello, world.`
