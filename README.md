@@ -20,7 +20,7 @@ This is an unofficial add-on for Windows. It isn't affiliated with Handy.
 2. Quit Handy, including its icon in the system tray.
 3. Navigate to this folder `%APPDATA%\com.pais.handy`
 4. Create a `hooks` folder if one isn't there.
-5. Copy both files into `hooks`.
+5. Copy both files into `%APPDATA%\com.pais.hand\hooks`.
 6. Start Handy.
    
 If you use the portable version of Handy, put the `hooks` folder in its data folder instead.
